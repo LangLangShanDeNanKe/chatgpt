@@ -76,6 +76,8 @@
 
 🔐 [写作猫](https://xiezuocat.com/)
 
+✅ [PTALK（深圳奥远云创）](https://www.ptalkai.com/)（AI语音智能硬件定制方案与「对话千年」K2历史人物桌面陪伴手办）
+
 ## 🔖 网址导航
 
 ✅ [FUTUREPEDIA](https://www.futurepedia.io/)
